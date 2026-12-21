@@ -10,7 +10,12 @@
 > _"Better Insights Today For a Stronger Tomorrow."_
 
 **Author:** Maryam Ahmed Abdullatif · [LinkedIn](https://www.linkedin.com/in/maryamghanem23) · [GitHub](https://github.com/mariemahmedghanem) · [Email](mailto:mariemahmedghanem@gmail.com)
+## 🖼 Dashboard Preview
 
+![Executive Overview](images/01_executive_overview.png)
+![Health & Education Analysis](images/02_health_analysis.png)
+![Economic Performance](images/03_economic_performance.png)
+![Country Details](images/04_country_details.png)
 ---
 
 ## 📌 Table of Contents
